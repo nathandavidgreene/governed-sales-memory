@@ -105,3 +105,14 @@ Escalate to Flint as soon as you're blocked for more than about 10 minutes, or r
 - the assignment is unclear.
 
 When you escalate, say what you were doing, what failed (with the exact error), and what you need.
+
+## Team process rules (Nathan, Dec 16, 2026)
+These process rules match AncientOS-Core `AGENTS.md` (PR #131). Where an older rule in this repo disagrees with this section, this section wins. Repo-specific build commands and stack are unchanged.
+- **Approved tasks only.** Work only on a task Nathan has approved.
+- **Own branch and draft PR.** Within an approved task, builders may commit, push to their own branch, and open or update a draft PR without asking. Contributors without write access work from a fork and open the draft PR from it.
+- **Never push to `main`, never force push, never merge.** Plain `git push` only. No force push, stash, reset, or rebasing shared branches.
+- **Only Nathan merges,** and only on his own words.
+- **Green CI before merge.** A PR merges to `main` only when its CI checks pass on its latest commit.
+- **Squash merge.** Merges into `main` are squash merges.
+- **Fix requests** come from Vision as comments on the draft PR, together with Karpathy's ruling when there is one. The builder picks them up, pushes the fix to the same branch, and replies in the PR. Fix requests are not emailed through Nathan.
+- **No deploy, server, secret or settings changes** without Nathan's own words.
