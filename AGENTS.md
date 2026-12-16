@@ -107,7 +107,7 @@ Escalate to Flint as soon as you're blocked for more than about 10 minutes, or r
 When you escalate, say what you were doing, what failed (with the exact error), and what you need.
 
 ## Team process rules (Nathan, Dec 16, 2026)
-These process rules match AncientOS-Core `AGENTS.md` (PR #131). Where an older rule in this repo disagrees with this section, this section wins. Repo-specific build commands and stack are unchanged.
+These process rules match the core repo's `AGENTS.md` (PR #131). Where an older rule in this repo disagrees with this section, this section wins. Repo-specific build commands and stack are unchanged.
 - **Approved tasks only.** Work only on a task Nathan has approved.
 - **Own branch and draft PR.** Within an approved task, builders may commit, push to their own branch, and open or update a draft PR without asking. Contributors without write access work from a fork and open the draft PR from it.
 - **Never push to `main`, never force push, never merge.** Plain `git push` only. No force push, stash, reset, or rebasing shared branches.
